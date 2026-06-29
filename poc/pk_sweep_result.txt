@@ -1,0 +1,10 @@
+=== LAMBDA SWEEP COMPLETE ===
+  lambda  rawlowk  LOOlowk  perobj_mean  perobj_std   min   max
+----------------------------------------------------------------
+    lam0    1.068    1.020        0.964       0.360  0.46  1.70
+  lam0.3    1.065    1.021        0.957       0.370  0.41  1.70
+    lam1    1.064    1.021        0.956       0.370  0.40  1.70
+    lam3    1.051    1.023        0.938       0.383  0.37  1.70
+
+std(z): 1.0=calibrated. perobj_std = object-to-object scatter (want small).
+raw=pooled un-rescaled; LOO=leave-one-out global rescale (out-of-sample).

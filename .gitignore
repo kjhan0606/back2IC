@@ -1,0 +1,38 @@
+# data and large binaries (backed up elsewhere; this repo = source code only)
+data/
+data128/
+data128_vel/
+data32_pot/
+data32_theta/
+data32_train/
+data32_vel/
+data64/
+musicrun/
+musicrun_map/
+ann_cb/
+ann_chk/
+ann_pk/
+ann_pol/
+diff_chk/
+diff_sweep/
+sbi-logs/
+__pycache__/
+
+# binary artifacts
+*.npz
+*.npy
+*.eqx
+*.pt
+*.pkl
+*.h5
+
+# logs / images / pdfs
+*.log
+*.png
+*.pdf
+
+# overleaf paper has its own git remote
+overleaf_project/
+
+# local agent state
+.claude/

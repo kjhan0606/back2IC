@@ -1,0 +1,4 @@
+GEN DONE: 7/7 tasks OK Wed Jun 24 22:53:44 KST 2026
+total train pairs now: 8024
+submitting retrain (score128.slurm, EPOCHS=100)
+Submitted batch job 169635

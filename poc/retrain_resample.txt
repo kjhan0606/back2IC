@@ -1,0 +1,5 @@
+RETRAIN DONE Thu Jun 25 15:04:21 KST 2026
+[clean] dropped 1 non-finite train sample(s)
+[data] train (8023, 128, 128, 128) val (128, 128, 128, 128) | d_obs mu=1.000 sd=1.490
+[done] best val 0.1895
+Submitted batch job 169834
